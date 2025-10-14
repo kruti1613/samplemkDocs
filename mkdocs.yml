@@ -1,5 +1,3 @@
-# mkdocs.yml  (for https://github.com/kruti1613/samplemkDocs)
-
 site_name: Sample MkDocs
 site_url: https://kruti1613.github.io/samplemkDocs/
 site_description: Project documentation with Markdown.
@@ -9,17 +7,12 @@ theme:
   features:
     - navigation.tabs
     - content.code.copy
-  palette:
-    - scheme: default
-      primary: blue
-      accent: pink
+  # Add palette later if you want
 
-# 👇 make the edit link point to YOUR repo + the docs folder
 repo_url: https://github.com/kruti1613/samplemkDocs
 repo_name: kruti1613/samplemkDocs
-edit_uri: edit/0.16/docs/       # <-- if your default branch is master, use: edit/master/docs/
+edit_uri: edit/HEAD/docs/
 
-# Use "nav" (preferred) instead of "pages"
 nav:
   - Home: index.md
   - User Guide:
@@ -40,7 +33,3 @@ markdown_extensions:
   - toc:
       permalink: ""
   - admonition
-
-  
-# (Optional) remove mkdocs.org tracking — it was from the original repo
-# google_analytics: ['UA-XXXXXX-X', 'your-domain']
