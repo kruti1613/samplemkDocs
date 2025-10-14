@@ -7,7 +7,7 @@ site_description: Project documentation with Markdown.
 # 👇 make the edit link point to YOUR repo + the docs folder
 repo_url: https://github.com/kruti1613/samplemkDocs
 repo_name: kruti1613/samplemkDocs
-edit_uri: edit/master/docs/      # <-- if your default branch is master, use: edit/master/docs/
+edit_uri: edit/master /docs/      # <-- if your default branch is master, use: edit/master/docs/
 
 # Use "nav" (preferred) instead of "pages"
 nav:
