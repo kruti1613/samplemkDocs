@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        <link rel="canonical" href="https://kruti1613.github.io/samplemkDocs/user-guide/custom-themes/">
+        <link rel="shortcut icon" href="../../img/favicon.ico">
+        <title>Custom Themes - Sample MkDocs</title>
+        <link href="../../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../../css/brands.min.css" rel="stylesheet">
+        <link href="../../css/solid.min.css" rel="stylesheet">
+        <link href="../../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../../css/extra.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../..">Sample MkDocs</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../.." class="nav-link">Home</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">User Guide</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../writing-your-docs/" class="dropdown-item">Writing Your Docs</a>
+</li>
+                                    
+<li>
+    <a href="../styling-your-docs/" class="dropdown-item">Styling Your Docs</a>
+</li>
+                                    
+<li>
+    <a href="../configuration/" class="dropdown-item">Configuration</a>
+</li>
+                                    
+<li>
+    <a href="../deploying-your-docs/" class="dropdown-item">Deploying Your Docs</a>
+</li>
+                                    
+<li>
+    <a href="./" class="dropdown-item active" aria-current="page">Custom Themes</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">About</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../../about/release-notes/" class="dropdown-item">Release Notes</a>
+</li>
+                                    
+<li>
+    <a href="../../about/contributing/" class="dropdown-item">Contributing</a>
+</li>
+                                    
+<li>
+    <a href="../../about/license/" class="dropdown-item">License</a>
+</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../deploying-your-docs/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../../about/release-notes/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="https://github.com/kruti1613/samplemkDocs/edit/0.16/docs/user-guide/custom-themes.md" class="nav-link">Edit on kruti1613/samplemkDocs
+                                    </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#custom-themes" class="nav-link">Custom themes</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#creating-a-custom-theme" class="nav-link">Creating a custom theme</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#basic-theme" class="nav-link">Basic theme</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#template-variables" class="nav-link">Template Variables</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#search-and-themes" class="nav-link">Search and themes</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#packaging-themes" class="nav-link">Packaging Themes</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="custom-themes">Custom themes<a class="headerlink" href="#custom-themes" title="Permanent link"></a></h1>
+<p>A guide to creating and distributing custom themes.</p>
+<hr />
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>If you are looking for third party themes, they are listed in the MkDocs
+<a href="https://github.com/mkdocs/mkdocs/wiki/MkDocs-Themes">community wiki</a>. If
+you want to share a theme you create, you should list it on the Wiki.</p>
+</div>
+<p>When creating a new theme, you can either follow the steps in this guide to
+create one from scratch or you can download the <code>mkdocs-basic-theme</code> as a
+basic, yet complete, theme with all the boilerplate required. <strong>You can find
+this base theme on <a href="https://github.com/mkdocs/mkdocs-basic-theme">GitHub</a></strong>.
+It contains detailed comments in the code to describe the different features
+and their usage.</p>
+<h2 id="creating-a-custom-theme">Creating a custom theme<a class="headerlink" href="#creating-a-custom-theme" title="Permanent link"></a></h2>
+<p>The bare minimum required for a custom theme is a <code>main.html</code> <a href="http://jinja.pocoo.org/docs/dev/">Jinja2
+template</a> file. This should be placed in a directory which will be the
+<code>theme_dir</code> and it should be created next to the <code>mkdocs.yml</code> configuration
+file. Within <code>mkdocs.yml</code>, specify the <code>theme_dir</code> option and set it to the
+name of the directory containing <code>main.html</code>. For example, given this example
+project layout:</p>
+<pre><code>mkdocs.yml
+docs/
+    index.md
+    about.md
+custom_theme/
+    main.html
+    ...
+</code></pre>
+<p>You would include the following settings in <code>mkdocs.yml</code> to use the custom theme
+directory:</p>
+<pre><code>theme: null
+theme_dir: 'custom_theme'
+</code></pre>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Generally, when building your own custom theme, the <code>theme</code> configuration
+setting would be set to <code>null</code>. However, if used in combination with the
+<code>theme_dir</code> configuration value a custom theme can be used to replace only
+specific parts of a built-in theme. For example, with the above layout and
+if you set <code>theme: "mkdocs"</code> then the <code>main.html</code> file in the <code>theme_dir</code>
+would replace that in the theme but otherwise the <code>mkdocs</code> theme would
+remain the same. This is useful if you want to make small adjustments to an
+existing theme.</p>
+<p>For more specific information, see <a href="../styling-your-docs/#using-the-theme_dir">styling your docs</a>.</p>
+</div>
+<h2 id="basic-theme">Basic theme<a class="headerlink" href="#basic-theme" title="Permanent link"></a></h2>
+<p>The simplest <code>main.html</code> file is the following:</p>
+<pre><code class="language-django">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;{% if page_title %}{{ page_title }} - {% endif %}{{ site_name }}&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    {{ content }}
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+<p>Article content from each page specified in <code>mkdocs.yml</code> is inserted using the
+<code>{{ content }}</code> tag. Style-sheets and scripts can be brought into this theme as
+with a normal HTML file. Navbars and tables of contents can also be generated
+and included automatically, through the <code>nav</code> and <code>toc</code> objects, respectively.
+If you wish to write your own theme, it is recommended to start with one of
+the <a href="https://github.com/mkdocs/mkdocs/tree/master/mkdocs/themes">built-in themes</a> and modify it accordingly.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>As MkDocs uses <a href="http://jinja.pocoo.org/">Jinja</a> as its template engine, you have access to all the
+power of Jinja, including <a href="http://jinja.pocoo.org/docs/dev/templates/#template-inheritance">template inheritance</a>. You may notice that the
+themes included with MkDocs make extensive use of template inheritance and
+blocks, allowing users to easily override small bits and pieces of the
+templates from the <a href="../styling-your-docs/#using-the-theme_dir">theme_dir</a>. Therefore, the built-in themes are
+implemented in a <code>base.html</code> file, which <code>main.html</code> extends. Although not
+required, third party template authors are encouraged to follow a similar
+pattern and may want to define the same <a href="../styling-your-docs/#overriding-template-blocks">blocks</a> as are used in the built-in
+themes for consistency.</p>
+</div>
+<h2 id="template-variables">Template Variables<a class="headerlink" href="#template-variables" title="Permanent link"></a></h2>
+<p>Each template in a theme is built with a template context. These are the
+variables that are available to themes. The context varies depending on the
+template that is being built. At the moment templates are either built with
+the global context or with a page specific context. The global context is used
+for HTML pages that don't represent an individual Markdown document, for
+example a 404.html page or search.html.</p>
+<h3 id="global-context">Global Context<a class="headerlink" href="#global-context" title="Permanent link"></a></h3>
+<p>The following variables are available globally on any template.</p>
+<h4 id="config">config<a class="headerlink" href="#config" title="Permanent link"></a></h4>
+<p>The <code>config</code> variable is an instance of MkDocs' config object generated from the
+<code>mkdocs.yml</code> config file. While you can use any config option, some commonly
+used options include:</p>
+<ul>
+<li><a href="../configuration/#site_name">config.site_name</a></li>
+<li><a href="../configuration/#site_url">config.site_url</a></li>
+<li><a href="../configuration/#site_author">config.site_author</a></li>
+<li><a href="../configuration/#site_description">config.site_description</a></li>
+<li><a href="../configuration/#repo_url">config.repo_url</a></li>
+<li><a href="../configuration/#repo_name">config.repo_name</a></li>
+<li><a href="../configuration/#copyright">config.copyright</a></li>
+<li><a href="../configuration/#google_analytics">config.google_analytics</a></li>
+</ul>
+<h4 id="nav">nav<a class="headerlink" href="#nav" title="Permanent link"></a></h4>
+<p>The <code>nav</code> variable is used to create the navigation for the documentation.
+Following is a basic usage example which outputs the first and second level
+navigation as a nested list.</p>
+<pre><code class="language-django">{% if nav|length&gt;1 %}
+    &lt;ul&gt;
+    {% for nav_item in nav %}
+        {% if nav_item.children %}
+            &lt;li&gt;{{ nav_item.title }}
+                &lt;ul&gt;
+                {% for nav_item in nav_item.children %}
+                    &lt;li class=&quot;{% if nav_item.active%}current{%endif%}&quot;&gt;
+                        &lt;a href=&quot;{{ nav_item.url }}&quot;&gt;{{ nav_item.title }}&lt;/a&gt;
+                    &lt;/li&gt;
+                {% endfor %}
+                &lt;/ul&gt;
+            &lt;/li&gt;
+        {% else %}
+            &lt;li class=&quot;{% if nav_item.active%}current{%endif%}&quot;&gt;
+                &lt;a href=&quot;{{ nav_item.url }}&quot;&gt;{{ nav_item.title }}&lt;/a&gt;
+            &lt;/li&gt;
+        {% endif %}
+    {% endfor %}
+    &lt;/ul&gt;
+{% endif %}
+</code></pre>
+<p>The <code>nav</code> object also contains a <code>hompage</code> object, which points to the <code>page</code>
+object of the homepage. For example, you may want to access <code>nav.homepage.url</code>.</p>
+<h4 id="base_url">base_url<a class="headerlink" href="#base_url" title="Permanent link"></a></h4>
+<p>The <code>base_url</code> provides a relative path to the root of the MkDocs project.
+This makes it easy to include links to static assets in your theme. For
+example, if your theme includes a <code>js</code> folder, to include <code>theme.js</code> from that
+folder on all pages you would do this:</p>
+<pre><code class="language-django">&lt;script src=&quot;{{ base_url }}/js/theme.js&quot;&gt;&lt;/script&gt;
+</code></pre>
+<h4 id="extra_css">extra_css<a class="headerlink" href="#extra_css" title="Permanent link"></a></h4>
+<p>Contains a list of URLs to the style-sheets listed in the <a href="../configuration/#extra_css">extra_css</a>
+config setting. Unlike the config setting, which contains local paths, this
+variable contains absolute paths from the homepage.</p>
+<h4 id="extra_javascript">extra_javascript<a class="headerlink" href="#extra_javascript" title="Permanent link"></a></h4>
+<p>Contains a list of URLs to the scripts listed in the <a href="../configuration/#extra_javascript">extra_javascript</a> config
+setting. Unlike the config setting, which contains local paths, this variable
+contains absolute paths from the homepage.</p>
+<h4 id="mkdocs_version">mkdocs_version<a class="headerlink" href="#mkdocs_version" title="Permanent link"></a></h4>
+<p>Contains the current MkDocs version.</p>
+<h4 id="build_date_utc">build_date_utc<a class="headerlink" href="#build_date_utc" title="Permanent link"></a></h4>
+<p>A Python datetime object that represents the date and time the documentation
+was built in UTC. This is useful for showing how recently the documentation
+was updated.</p>
+<h4 id="page">page<a class="headerlink" href="#page" title="Permanent link"></a></h4>
+<p>In templates which are not rendered from a Markdown source file, the <code>page</code>
+variable is <code>None</code>. In templates which are rendered from a Markdown source file,
+the <code>page</code> variable contains a page object with the following attributes:</p>
+<h5 id="pagetitle">page.title<a class="headerlink" href="#pagetitle" title="Permanent link"></a></h5>
+<p>Contains the Title for the current page.</p>
+<h5 id="pagecontent">page.content<a class="headerlink" href="#pagecontent" title="Permanent link"></a></h5>
+<p>The rendered Markdown as HTML, this is the contents of the documentation.</p>
+<h5 id="pagetoc">page.toc<a class="headerlink" href="#pagetoc" title="Permanent link"></a></h5>
+<p>An object representing the Table of contents for a page. Displaying the table
+of contents as a simple list can be achieved like this.</p>
+<pre><code class="language-django">&lt;ul&gt;
+{% for toc_item in page.toc %}
+    &lt;li&gt;&lt;a href=&quot;{{ toc_item.url }}&quot;&gt;{{ toc_item.title }}&lt;/a&gt;&lt;/li&gt;
+    {% for toc_item in toc_item.children %}
+        &lt;li&gt;&lt;a href=&quot;{{ toc_item.url }}&quot;&gt;{{ toc_item.title }}&lt;/a&gt;&lt;/li&gt;
+    {% endfor %}
+{% endfor %}
+&lt;/ul&gt;
+</code></pre>
+<h5 id="pagemeta">page.meta<a class="headerlink" href="#pagemeta" title="Permanent link"></a></h5>
+<p>A mapping of the metadata included at the top of the markdown page. In this
+example we define a <code>source</code> property above the page title.</p>
+<pre><code class="language-no-highlight">source: generics.py
+        mixins.py
+
+# Page title
+
+Content...
+</code></pre>
+<p>A template can access this metadata for the page with the <code>meta.source</code>
+variable. This could then be used to link to source files related to the
+documentation page.</p>
+<pre><code class="language-django">{% for filename in page.meta.source %}
+  &lt;a class=&quot;github&quot; href=&quot;https://github.com/.../{{ filename }}&quot;&gt;
+    &lt;span class=&quot;label label-info&quot;&gt;{{ filename }}&lt;/span&gt;
+  &lt;/a&gt;
+{% endfor %}
+</code></pre>
+<h5 id="pagecanonical_url">page.canonical_url<a class="headerlink" href="#pagecanonical_url" title="Permanent link"></a></h5>
+<p>The full, canonical URL to the current page. This includes the <code>site_url</code> from
+the configuration.</p>
+<h5 id="pageedit_url">page.edit_url<a class="headerlink" href="#pageedit_url" title="Permanent link"></a></h5>
+<p>The full URL to the input page in the source repository. Typically used to
+provide a link to edit the source page.</p>
+<h5 id="pageurl">page.url<a class="headerlink" href="#pageurl" title="Permanent link"></a></h5>
+<p>The URL to the current page not including the <code>site_url</code> from the configuration.</p>
+<h5 id="pageis_homepage">page.is_homepage<a class="headerlink" href="#pageis_homepage" title="Permanent link"></a></h5>
+<p>Evaluates to <code>True</code> for the homepage of the site and <code>False</code> for all other
+pages. This can be used in conjunction with other attributes of the <code>page</code>
+object to alter the behavior. For example, to display a different title
+on the homepage:</p>
+<pre><code class="language-django">{% if not page.is_homepage %}{{ page.title }} - {% endif %}{{ site_name }}
+</code></pre>
+<h5 id="pageprevious_page">page.previous_page<a class="headerlink" href="#pageprevious_page" title="Permanent link"></a></h5>
+<p>The page object for the previous  page. The usage is the same as for
+<code>page</code>.</p>
+<h5 id="pagenext_page">page.next_page<a class="headerlink" href="#pagenext_page" title="Permanent link"></a></h5>
+<p>The page object for the next page.The usage is the same as for <code>page</code>.</p>
+<h3 id="extra-context">Extra Context<a class="headerlink" href="#extra-context" title="Permanent link"></a></h3>
+<p>Additional variables can be passed to the template with the
+<a href="/user-guide/configuration.md#extra"><code>extra</code></a> configuration option. This is a
+set of key value pairs that can make custom templates far more flexible.</p>
+<p>For example, this could be used to include the project version of all pages
+and a list of links related to the project. This can be achieved with the
+following <code>extra</code> configuration:</p>
+<pre><code class="language-yaml">extra:
+    version: 0.13.0
+    links:
+        - https://github.com/mkdocs
+        - https://docs.readthedocs.org/en/latest/builds.html#mkdocs
+        - http://www.mkdocs.org/
+</code></pre>
+<p>And then displayed with this HTML in the custom theme.</p>
+<pre><code class="language-django">{{ config.extra.version }}
+
+{% if config.extra.links %}
+  &lt;ul&gt;
+  {% for link in config.extra.links %}
+      &lt;li&gt;{{ link }}&lt;/li&gt;
+  {% endfor %}
+  &lt;/ul&gt;
+{% endif %}
+</code></pre>
+<h2 id="search-and-themes">Search and themes<a class="headerlink" href="#search-and-themes" title="Permanent link"></a></h2>
+<p>As of MkDocs <code>0.13</code> client side search support has been added to MkDocs with
+<a href="http://lunrjs.com/">Lunr.js</a>.</p>
+<p>Search can either be added to every page in the theme or to a dedicated
+template which must be named <code>search.html</code>. The search template will be build
+with the same name and can be viewable with <code>mkdocs serve</code> at
+<code>http://localhost:8000/search.html</code>. An example of the two different
+approaches can be seen by comparing the <code>mkdocs</code> and <code>readthedocs</code> themes.</p>
+<p>The following HTML needs to be added to the theme so the JavaScript is loaded
+for Lunr.js.</p>
+<pre><code class="language-django">&lt;script&gt;var base_url = '{{ base_url }}';&lt;/script&gt;
+&lt;script data-main=&quot;{{ base_url }}/mkdocs/js/search.js&quot; src=&quot;{{ base_url }}/mkdocs/js/require.js&quot;&gt;&lt;/script&gt;
+</code></pre>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The above JavaScript will download the search index, for larger
+documentation projects this can be a heavy operation. In those cases, it
+is suggested that you either use the <code>search.html</code> approach to only
+include search on one page or load the JavaScript on an event like a form
+submit.</p>
+</div>
+<p>This loads the JavaScript and sets a global variable <code>base_url</code> which allows
+the JavaScript to make the links relative to the current page. The above
+JavaScript, with the following HTML in a <code>search.html</code> template will add a
+full search implementation to your theme.</p>
+<pre><code class="language-django">&lt;h1 id=&quot;search&quot;&gt;Search Results&lt;/h1&gt;
+
+&lt;form action=&quot;search.html&quot;&gt;
+  &lt;input name=&quot;q&quot; id=&quot;mkdocs-search-query&quot; type=&quot;text&quot; &gt;
+&lt;/form&gt;
+
+&lt;div id=&quot;mkdocs-search-results&quot;&gt;
+  Sorry, page not found.
+&lt;/div&gt;
+</code></pre>
+<p>This works by looking for the specific ID's used in the above HTML. The input
+for the user to type the search query must have the ID <code>mkdocs-search-query</code>
+and <code>mkdocs-search-results</code> is the directory where the results will be placed.</p>
+<h2 id="packaging-themes">Packaging Themes<a class="headerlink" href="#packaging-themes" title="Permanent link"></a></h2>
+<p>MkDocs makes use of <a href="https://packaging.python.org/en/latest/">Python packaging</a> to distribute themes. This comes with a
+few requirements.</p>
+<p>To see an example of a package containing one theme, see the <a href="http://mkdocs.github.io/mkdocs-bootstrap/">MkDocs Bootstrap
+theme</a> and to see a package that contains many themes, see the <a href="http://mkdocs.github.io/mkdocs-bootswatch/">MkDocs
+Bootswatch theme</a>.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>It is not strictly necessary to package a theme, as the entire theme
+can be contained in the <code>theme_dir</code>. If you have created a "one-off theme,"
+that should be sufficent. However, if you intend to distribute your theme
+for others to use, packaging the theme has some advantages. By packaging
+your theme, your users can more easily install it and they can them take
+advantage of the <a href="../styling-your-docs/#using-the-theme_dir">theme_dir</a> to make tweaks to your theme to better suit
+their needs.</p>
+</div>
+<h3 id="package-layout">Package Layout<a class="headerlink" href="#package-layout" title="Permanent link"></a></h3>
+<p>The following layout is recommended for themes. Two files at the top level
+directory called <code>MANIFEST.in</code> amd <code>setup.py</code> beside the theme directory which
+contains an empty <code>__init__.py</code> file and your template and media files.</p>
+<pre><code class="language-no-highlight">.
+|-- MANIFEST.in
+|-- theme_name
+|   |-- __init__.py
+|   |-- main.py
+|   |-- styles.css
+`-- setup.py
+</code></pre>
+<p>The <code>MANIFEST.in</code> file should contain the following contents but with
+theme_name updated and any extra file extensions added to the include.</p>
+<pre><code class="language-no-highlight">recursive-include theme_name *.ico *.js *.css *.png *.html *.eot *.svg *.ttf *.woff
+recursive-exclude * __pycache__
+recursive-exclude * *.py[co]
+</code></pre>
+<p>The <code>setup.py</code> should include the following text with the modifications
+described below.</p>
+<pre><code class="language-python">from setuptools import setup, find_packages
+
+VERSION = '0.0.1'
+
+
+setup(
+    name=&quot;mkdocs-themename&quot;,
+    version=VERSION,
+    url='',
+    license='',
+    description='',
+    author='',
+    author_email='',
+    packages=find_packages(),
+    include_package_data=True,
+    entry_points={
+        'mkdocs.themes': [
+            'themename = theme_name',
+        ]
+    },
+    zip_safe=False
+)
+</code></pre>
+<p>Fill in the URL, license, description, author and author email address.</p>
+<p>The name should follow the convention <code>mkdocs-themename</code> (like <code>mkdocs-
+bootstrap</code> and <code>mkdocs-bootswatch</code>), starting with MkDocs, using hyphens to
+separate words and including the name of your theme.</p>
+<p>Most of the rest of the file can be left unedited. The last section we need to
+change is the entry_points. This is how MkDocs finds the theme(s) you are
+including in the package. The name on the left is the one that users will use
+in their mkdocs.yml and the one on the right is the directory containing your
+theme files.</p>
+<p>The directory you created at the start of this section with the main.html file
+should contain all of the other theme files. The minimum requirement is that
+it includes a <code>main.html</code> for the theme. It <strong>must</strong> also include a
+<code>__init__.py</code> file which should be empty, this file tells Python that the
+directory is a package.</p>
+<h3 id="distributing-themes">Distributing Themes<a class="headerlink" href="#distributing-themes" title="Permanent link"></a></h3>
+<p>With the above changes, your theme should now be ready to install. This can be
+done with pip, using <code>pip install .</code> if you are still in the same directory as
+the setup.py.</p>
+<p>Most Python packages, including MkDocs, are distributed on PyPI. To do this,
+you should run the following command.</p>
+<pre><code class="language-no-highlight">python setup.py register
+</code></pre>
+<p>If you don't have an account setup, you should be prompted to create one.</p>
+<p>For a much more detailed guide, see the official Python packaging
+documentation for <a href="https://packaging.python.org/en/latest/distributing/">Packaging and Distributing Projects</a>.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "../..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../../js/base.js"></script>
+        <script src="../../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
