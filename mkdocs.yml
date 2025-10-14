@@ -4,14 +4,20 @@ site_name: Sample MkDocs
 site_url: https://kruti1613.github.io/samplemkDocs/
 site_description: Project documentation with Markdown.
 
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: blue
+      accent: pink
+
 # 👇 make the edit link point to YOUR repo + the docs folder
 repo_url: https://github.com/kruti1613/samplemkDocs
 repo_name: kruti1613/samplemkDocs
 edit_uri: edit/0.16/docs/       # <-- if your default branch is master, use: edit/master/docs/
-
-# theam 
-theme:
-  name: material
 
 # Use "nav" (preferred) instead of "pages"
 nav:
