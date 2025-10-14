@@ -30,6 +30,7 @@ markdown_extensions:
   - toc:
       permalink: ""
   - admonition
+
   
 # (Optional) remove mkdocs.org tracking — it was from the original repo
 # google_analytics: ['UA-XXXXXX-X', 'your-domain']
